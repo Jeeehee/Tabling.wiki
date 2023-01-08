@@ -1,4 +1,5 @@
-
 ### [1. Tab 변경시, ColletcionView의 Data가 중복되어 표시](https://github.com/Jeeehee/Tabling/wiki/Tab-%EB%B3%80%EA%B2%BD%EC%8B%9C,-ColletcionView%EC%9D%98-Data%EA%B0%80-%EC%A4%91%EB%B3%B5%EB%90%98%EC%96%B4-%ED%91%9C%EC%8B%9C)  
 ### [2. StoryBoard 사용시 ViewModel 주입 방법](https://github.com/Jeeehee/Tabling/wiki/StoryBoard-%EC%82%AC%EC%9A%A9%EC%8B%9C-ViewModel-%EC%A3%BC%EC%9E%85-%EB%B0%A9%EB%B2%95)  
 ### [3. CollectionViewCell이 UseCase 소유](https://github.com/Jeeehee/Tabling/wiki/CollectionViewCell%EC%9D%B4-UseCase-%EC%86%8C%EC%9C%A0)
+### [4. 이미지 캐싱 : 디스크 캐싱? 메모리 캐싱??](https://github.com/Jeeehee/Tabling/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%BA%90%EC%8B%B1-:-%EB%94%94%EC%8A%A4%ED%81%AC-%EC%BA%90%EC%8B%B1%3F-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%BA%90%EC%8B%B1%3F)
+### [5. Deployment Target과 Library, 패키지 매니저 선택 이유](https://github.com/Jeeehee/Tabling/wiki/Deployment-Target%EA%B3%BC-Library,-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
